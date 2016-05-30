@@ -15,7 +15,7 @@
 * TitanHQ = SpamTitan
 * SpeakTalkChat
 * BrightWork
-* Galway EC
+* Galway EC, Excited Ireland, EU Code Week Ireland, Robotics Ireland https://twitter.com/Galwayec3/status/604300556786601984/photo/1
 * QuickTec
 * Wayfair
 * EssentialSkillz
