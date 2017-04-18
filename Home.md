@@ -27,3 +27,8 @@
 * HID Global
 * SCCUL Centre Companies
 * Romero Games
+* Aró Digital Strategy
+* All the PorterShed companies
+* Siteminder
+* Ipswitch
+* Mathworks
