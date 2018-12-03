@@ -1,3 +1,13 @@
+# Fonts Used (100% Free)
+
+* Exo 2 https://www.dafont.com/exo-2.font
+* FontAwesome 4 https://fontawesome.com/v4.7.0/
+* Futura Handwritten https://www.dafont.com/futurahandwritten.font
+* HelvetiHand https://www.dafont.com/helvetihand.font
+* Libby Hand https://www.dafont.com/libbyhand.font
+* Roboto https://www.dafont.com/roboto.font
+* Woodcutter (Simple Font) https://www.dafont.com/woodcutter-simple-font.font
+
 # To Do
 
 * Econiq
