@@ -43,3 +43,5 @@
 * Ipswitch
 * Mathworks
 * Sleepless.ie
+* Diligent Corporation
+* Alison (new logo)
