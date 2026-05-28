@@ -8,8 +8,7 @@
 * Roboto https://www.dafont.com/roboto.font
 * Woodcutter (Simple Font) https://www.dafont.com/woodcutter-simple-font.font
 
-~~
-# To Do -> Done
+# Older Updates
 
 * Econiq
 * Aviva
@@ -46,4 +45,3 @@
 * Sleepless.ie
 * Diligent Corporation
 * Alison (new logo)
-~~
